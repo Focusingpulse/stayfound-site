@@ -1,47 +1,54 @@
 # Stayfound Optimized
 
-> Stayfound Optimized makes the public record of a business agree with reality. It traces how Maps, search engines, and AI assistants name, describe, and recommend a business, then repairs the source and verifies the answer again.
+> Stayfound Optimized makes the public record of a business agree with reality. Founded by Chris Bruyette in Northern Colorado, it provides SEO, Answer Engine Optimization (AEO), insight engineering, and entity repair for businesses across Northern Colorado, the Colorado Front Range, and the United States remotely.
 
 ## What this is
 
-Stayfound Optimized is an entity, answer, and authority practice founded by Chris Bruyette. The work is for established businesses and mission-driven organizations whose reputation matters and whose public record needs to be accurate.
+Stayfound Optimized traces how Google Maps, search engines, and AI assistants name, describe, and recommend a business, repairs the broken source behind inaccurate or absent answers, and retests to verify whether the answer actually changes.
 
-The practice separates three questions:
+Chris Bruyette founded Stayfound Optimized after years in custom doors, trim carpentry, irrigation, and landscape construction. The practice is built for service-minded business owners who take pride in their craft and want the digital side of the mirror to reflect the quality of their real-world work.
 
-1. **Named:** Does the business appear when a buyer asks for a recommendation?
-2. **Described:** Is the business described accurately, or are old, mixed, or borrowed details being used?
-3. **Recommended:** Is the wider evidence strong enough for a buyer to trust the recommendation?
+The practice separates four distinct questions:
 
-## The first step
+1. **Named:** Does the business appear when a buyer asks Maps, search, or an AI assistant for a recommendation?
+2. **Described:** Is the business described accurately with current services and markets, or are stale, mixed, or borrowed details being surfaced?
+3. **Recommended:** Is the wider evidence (profiles, reviews, structured data, and independent sources) strong enough for a buyer to trust the recommendation?
+4. **Verified:** After a source repair ships, does a dated retest of the exact same buyer prompt confirm what actually changed?
 
-- [The Public Record Audit](https://stayfoundoptimized.com/audit/): the first paid decision. It examines Maps and search, entity identity, AI answers, and source consistency. The client keeps the findings whether or not further work follows.
+## Service area
 
-## How the work runs
+- Local: Northern Colorado and Colorado Front Range (including Fort Collins, Loveland, Boulder, Longmont, Golden, and the Denver metro area).
+- Remote: Established businesses and mission-driven organizations across the United States.
+- Privacy note: Stayfound Optimized operates as a service-area business; no private street address is published.
 
-1. **Observe:** Test the questions real buyers ask across relevant AI engines.
-2. **Trace:** Identify the pages, listings, profiles, reviews, and data that shaped the answer.
-3. **Fix:** Repair the entity, structure, citations, or content that caused the problem.
-4. **Verify:** Run the same test again and record what changed.
+## The 6-step Veracity Loop
+
+1. **Lock:** Set one canonical business name, offer lineup, service area, founder record, and privacy boundary.
+2. **Verify:** Compare the website, JSON-LD schema, core profiles, citations, and reviews against real-world truth.
+3. **Harvest:** Gather real buyer questions, objections, and first-party proof from inside the business.
+4. **Measure:** Run realistic buyer prompts across search, Maps, and AI engines and record dated baselines.
+5. **Repair:** Fix the exact page block, schema node, llms.txt file, profile, citation, or missing proof asset.
+6. **Verify Again:** Retest the same buyer prompts after recrawl and log what moved and what remains open.
 
 ## Public pages
 
-- [Home](https://stayfoundoptimized.com/)
-- [The Audit](https://stayfoundoptimized.com/audit/)
-- [How It Works](https://stayfoundoptimized.com/how-it-works/)
-- [The Method](https://stayfoundoptimized.com/method/)
-- [Proof and Answer Receipts](https://stayfoundoptimized.com/results/)
-- [About Chris](https://stayfoundoptimized.com/about/)
+- [Home](https://stayfoundoptimized.com/): Overview, mirror philosophy, free AI self-check tool, Receipt 00 preview, services, and FAQs.
+- [The Public Record Audit](https://stayfoundoptimized.com/audit/): Detailed breakdown of the $360 one-time entry audit and deliverables.
+- [How It Works](https://stayfoundoptimized.com/how-it-works/): The 6-step Veracity Loop and four evidence labels (Measured, Traced, Judgment, Not yet measured).
+- [The Method](https://stayfoundoptimized.com/method/): Visibility distinctions (Named, Described, Recommended, Verified), insight engineering, and ethical guardrails.
+- [Proof and Receipt 00](https://stayfoundoptimized.com/results/): Permissioned proof policy and Receipt 00 documenting Stayfound Optimized's own dated Dec 23, 2026 baseline and Dec 29, 2026 Wave 1 rebuild.
+- [About Chris](https://stayfoundoptimized.com/about/): Founder bio, trades roots, and operating standard.
 
-## Services
+## Canonical services and pricing
 
-- [The Foundation Audit](https://stayfoundoptimized.com/#offers): $360 one time. A measured finding and prioritized fix path.
-- [The Three-Engine Setup](https://stayfoundoptimized.com/#offers): $660 one time. Google, Apple, and Bing presence established and brought into agreement.
-- [Cited and Correct](https://stayfoundoptimized.com/#offers): $470 per month. Ongoing AI visibility measurement and citation correction.
-- [The Record](https://stayfoundoptimized.com/#offers): $985 per month. Ongoing measurement plus original research and authority work.
+- [The Public Record Audit](https://stayfoundoptimized.com/audit/): $360 one time. Measured baseline across Maps, search, entity identity, AI answers, and source trail, delivered with a prioritized repair order you keep either way.
+- [The Three-Engine Setup](https://stayfoundoptimized.com/#offers): $660 one time. Google Business Profile, Apple Business Connect, Bing Places, supporting site structure, JSON-LD schema, and core citations established and aligned.
+- [Cited and Correct](https://stayfoundoptimized.com/#offers): $470 per month (month to month). Ongoing AI visibility measurement, per-engine citation tracking, citation corrections, and plain monthly change receipts.
+- [The Record](https://stayfoundoptimized.com/#offers): $985 per month (month to month). Everything in Cited and Correct plus buyer-question insight engineering, original guides, visual proof assets, and expanded independent corroboration.
 
-## Important limits
+## Important limits and guardrails
 
-Stayfound Optimized does not promise a specific ranking or AI answer next week. It does not use fake reviews, copied claims, or city-swapped pages. Findings should be traceable to a measurement, a source, or an explicitly labeled judgment.
+Stayfound Optimized does not promise a guaranteed ranking or a specific AI answer on a fixed timetable. It never uses fake reviews, fabricated testimonials, or thin city-swapped doorway pages. Client businesses remain strictly private unless explicit written permission is granted. Every consequential claim is labeled as Measured, Traced, Judgment, or Not yet measured.
 
 ## Contact
 
